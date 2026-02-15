@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found - SMIT</title>
+    <!-- Sweet Alert2 Link -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <a href="dashboard.html" class="btn btn-outline-success">← Back</a>
+            <h3 class="text-success m-0">Lost & Found Portal</h3>
+        </div>
+        
+        <div class="card p-4 shadow-sm">
+            <h5>Post New Item</h5>
+            <div class="mb-2">
+                <input type="text" id="itemTitle" class="form-control" placeholder="Item Name (e.g. Wallet, Key)">
+            </div>
+            <div class="mb-2">
+                <textarea id="itemDesc" class="form-control" placeholder="Description & Location"></textarea>
+            </div>
+            <button onclick="saveLostFound()" class="btn btn-saylani-green">Submit Report</button>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

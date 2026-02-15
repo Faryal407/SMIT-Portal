@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SMIT</title>
+    <!-- Sweet Alert2 Link -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark shadow-sm px-4">
+        <span class="navbar-brand mb-0 h1">Saylani IT Hub</span>
+        <button onclick="logout()" class="btn btn-light btn-sm fw-bold">Logout</button>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>Welcome to Campus Services</h2>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 text-center p-4">
+                    <div class="display-4 text-success mb-2">📦</div>
+                    <h5 class="fw-bold">Lost & Found</h5>
+                    <p class="text-muted small">Report or search for lost items in campus.</p>
+                    <a href="lost-found.html" class="btn btn-saylani-green mt-auto">Open Module</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 text-center p-4">
+                    <div class="display-4 text-primary mb-2">🛠️</div>
+                    <h5 class="fw-bold">Complaints</h5>
+                    <p class="text-muted small">Issue with electricity, water or internet?</p>
+                    <a href="./complient.html" class="btn btn-saylani-blue mt-auto">File Complaint</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 text-center p-4">
+                    <div class="display-4 text-warning mb-2">🤝</div>
+                    <h5 class="fw-bold">Volunteer</h5>
+                    <p class="text-muted small">Help us manage Saylani's mega events.</p>
+                    <a href="./volunteer.html" class="btn btn-dark mt-auto">Join Team</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html> 
